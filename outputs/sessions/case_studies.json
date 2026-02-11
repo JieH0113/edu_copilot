@@ -1,0 +1,228 @@
+[
+  {
+    "case_number": 1,
+    "case_name": "成功案例1: 优秀答案",
+    "case_type": "成功",
+    "topic": "Linear Algebra",
+    "difficulty": "medium",
+    "question": "Consider the linear transformation T: ℝ³ → ℝ² defined by T(x₁, x₂, x₃) = (2x₁ - x₂ + 3x₃, x₁ + 4x₂ - x₃). Find the matrix representation of T with respect to the standard bases of ℝ³ and ℝ², and then determine whether T is onto. Justify your answer.",
+    "explanation": "Alright — let’s go step-by-step.\n\n---\n\n## **1. Understanding the problem**\n\nWe have  \n\\[\nT: \\mathbb{R}^3 \\to \\mathbb{R}^2\n\\]\ndefined by  \n\\[\nT(x_1, x_2, x_3) = (2x_1 - x_2 + 3x_3, \\; x_1 + 4x_2 - x_3).\n\\]\n\nWe need to:\n\n1. Find the matrix representation of \\( T \\) with respect to the **standard bases**.\n2. Determine whether \\( T \\) is **onto** (surjective).\n\n---\n\n## **2. Matrix representation w.r.t. standard bases**\n\nThe **standard basis** for \\( \\mathbb{R}^3 \\) is  \n\\[\n\\mathbf{e}_1 = (1,0,0), \\quad \\mathbf{e}_2 = (0,1,0), \\quad \\mathbf{e}_3 = (0,0,1).\n\\]\n\nThe **standard basis** for \\( \\mathbb{R}^2 \\) is  \n\\[\n\\mathbf{f}_1 = (1,0), \\quad \\mathbf{f}_2 = (0,1).\n\\]\n\nTo find the matrix \\( A \\) such that \\( T(\\mathbf{x}) = A\\mathbf{x} \\), we compute \\( T \\) on each basis vector of \\( \\mathbb{R}^3 \\) and write the output in terms of \\( \\mathbf{f}_1, \\mathbf{f}_2 \\).\n\n- \\( T(\\mathbf{e}_1) = T(1,0,0) = (2, 1) = 2\\mathbf{f}_1 + 1\\mathbf{f}_2 \\)\n- \\( T(\\mathbf{e}_2) = T(0,1,0) = (-1, 4) = -1\\mathbf{f}_1 + 4\\mathbf{f}_2 \\)\n- \\( T(\\mathbf{e}_3) = T(0,0,1) = (3, -1) = 3\\mathbf{f}_1 + (-1)\\mathbf{f}_2 \\)\n\nThe matrix \\( A \\) has **columns** equal to these coordinate vectors:\n\n\\[\nA = \\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}.\n\\]\n\n**Check:**  \nFor any \\( \\mathbf{x} = (x_1, x_2, x_3)^T \\),  \n\\[\nA\\mathbf{x} = \\begin{bmatrix}\n2x_1 - x_2 + 3x_3 \\\\\nx_1 + 4x_2 - x_3\n\\end{bmatrix},\n\\]\nwhich matches \\( T(x_1, x_2, x_3) \\).\n\n✅ **Matrix representation:**  \n\\[\nA = \\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}.\n\\]\n\n---\n\n## **3. Determining if \\( T \\) is onto**\n\nA linear transformation \\( T: \\mathbb{R}^n \\to \\mathbb{R}^m \\) is **onto** if and only if its image (column space) is all of \\( \\mathbb{R}^m \\).\n\nFor \\( T \\) given by \\( T(\\mathbf{x}) = A\\mathbf{x} \\), this means:  \n\\[\n\\text{rank}(A) = m = 2.\n\\]\n\nWe find the rank of \\( A \\) by row reduction.\n\n\\[\nA = \\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}.\n\\]\n\nSwap rows for convenience (optional):  \n\\[\n\\begin{bmatrix}\n1 & 4 & -1 \\\\\n2 & -1 & 3\n\\end{bmatrix}.\n\\]\n\nRow 2 → Row 2 − 2×Row 1:  \n\\[\n\\begin{bmatrix}\n1 & 4 & -1 \\\\\n0 & -9 & 5\n\\end{bmatrix}.\n\\]\n\nMultiply Row 2 by \\( -\\frac{1}{9} \\):  \n\\[\n\\begin{bmatrix}\n1 & 4 & -1 \\\\\n0 & 1 & -\\frac{5}{9}\n\\end{bmatrix}.\n\\]\n\nRow 1 → Row 1 − 4×Row 2:  \n\\[\n\\begin{bmatrix}\n1 & 0 & -1 + \\frac{20}{9} \\\\\n0 & 1 & -\\frac{5}{9}\n\\end{bmatrix}\n= \\begin{bmatrix}\n1 & 0 & \\frac{11}{9} \\\\\n0 & 1 & -\\frac{5}{9}\n\\end{bmatrix}.\n\\]\n\nWe have **two pivots** (in columns 1 and 2).  \nSo:\n\\[\n\\text{rank}(A) = 2.\n\\]\n\nSince \\( \\text{rank}(A) = 2 \\) and the target space \\( \\mathbb{R}^2 \\) has dimension 2, \\( T \\) is **onto**.\n\n---\n\n## **4. Justification in terms of onto**\n\n**Reason:**  \nFor a",
+    "student_answer": "Alright, let’s work through this step by step.\n\n---\n\n**Step 1: Recall the setup**\n\nWe have \\( T: \\mathbb{R}^3 \\to \\mathbb{R}^2 \\) defined by  \n\\[\nT(x_1, x_2, x_3) = (2x_1 - x_2 + 3x_3, \\; x_1 + 4x_2 - x_3).\n\\]\n\nThe standard basis for \\( \\mathbb{R}^3 \\) is \\( \\{ e_1, e_2, e_3 \\} \\) where  \n\\( e_1 = (1,0,0), e_2 = (0,1,0), e_3 = (0,0,1) \\).  \nThe standard basis for \\( \\mathbb{R}^2 \\) is \\( \\{ f_1, f_2 \\} \\) with \\( f_1 = (1,0), f_2 = (0,1) \\).\n\n---\n\n**Step 2: Find the matrix representation**\n\nThe matrix \\( A \\) of \\( T \\) with respect to the standard bases has columns \\( T(e_1), T(e_2), T(e_3) \\).\n\n- \\( T(e_1) = T(1,0,0) = (2, 1) \\)  \n- \\( T(e_2) = T(0,1,0) = (-1, 4) \\)  \n- \\( T(e_3) = T(0,0,1) = (3, -1) \\)\n\nSo the matrix is:\n\\[\nA = \\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}.\n\\]\n\n---\n\n**Step 3: Determine if \\( T \\) is onto**\n\nA linear transformation \\( T: \\mathbb{R}^3 \\to \\mathbb{R}^2 \\) is onto if and only if its image (column space) is all of \\( \\mathbb{R}^2 \\).  \nFor a matrix \\( A \\), this happens if the columns span \\( \\mathbb{R}^2 \\), i.e., if \\( \\text{rank}(A) = 2 \\).\n\nLet’s check the rank by row reduction:\n\n\\[\n\\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}\n\\]\nSwap rows for convenience (optional, but easier):\n\\[\n\\begin{bmatrix}\n1 & 4 & -1 \\\\\n2 & -1 & 3\n\\end{bmatrix}\n\\]\nRow 2 → Row 2 − 2×Row 1:\n\\[\n\\begin{bmatrix}\n1 & 4 & -1 \\\\\n0 & -9 & 5\n\\end{bmatrix}\n\\]\nThe second row is not all zeros, so we have two pivots (one in each row).  \nThus \\( \\text{rank}(A) = 2 \\).\n\nSince \\( \\dim(\\mathbb{R}^2) = 2 \\), rank 2 means the columns span \\( \\mathbb{R}^2 \\), so \\( T \\) is onto.\n\n---\n\n**Step 4: Justification in words**\n\n\\( T \\) is onto because the matrix \\( A \\) has rank 2, which equals the dimension of the codomain \\( \\mathbb{R}^2 \\).  \nAlternatively, we can see that the two rows of \\( A \\) are linearly independent, so the row rank is 2, hence column rank is 2, meaning the image is all of \\( \\mathbb{R}^2 \\).\n\n---\n\n**Final answer:**\n\nMatrix of \\( T \\):\n\\[\nA = \\begin{bmatrix}\n2 & -1 & 3 \\\\\n1 & 4 & -1\n\\end{bmatrix}.\n\\]\n\n\\( T \\) is onto because \\( \\text{rank}(A) = 2 \\), so the image is the whole codomain \\( \\mathbb{R}^2 \\).",
+    "answer_quality": "excellent",
+    "evaluation": {
+      "correctness": 10,
+      "clarity": 9,
+      "completeness": 9,
+      "pedagogical_value": 8,
+      "depth": 8,
+      "creativity": 6,
+      "score": 91,
+      "strengths": [
+        "Perfectly correct matrix representation with clear step-by-step derivation",
+        "Accurate rank calculation and correct conclusion about surjectivity",
+        "Well-structured logical flow with clear labeling of steps"
+      ],
+      "weaknesses": [
+        "Row reduction could be slightly more detailed in showing the final pivot positions",
+        "Could explicitly mention the rank-nullity theorem connection for deeper insight"
+      ],
+      "feedback": "Excellent work! Your solution is mathematically perfect and clearly presented. You correctly computed the matrix representation by applying T to the standard basis vectors, and your rank analysis correctly establishes that T is onto. To enhance your answer further, consider: 1) Completing the row reduction to explicitly show the pivot columns, 2) Mentioning that since rank(A)=2 and dim(ℝ²)=2, the column space equals ℝ², 3) Briefly connecting to the rank-nullity theorem (dim(ker T)=1, dim(im T)=2, so T is surjective but not injective). Your approach is methodical and pedagogically sound—maintain this clarity while adding these connections for even stronger explanations."
+    },
+    "feedback": {
+      "next_steps": [
+        "Practice completing row reduction to explicitly identify pivot columns in your matrices",
+        "Incorporate the rank-nullity theorem explicitly in your analysis of linear transformations",
+        "Work on connecting abstract concepts (like surjectivity) to both matrix properties and dimension arguments"
+      ],
+      "recommended_topics": [
+        "Rank-Nullity Theorem applications",
+        "Row reduction and pivot identification",
+        "Connecting matrix properties to transformation properties (injectivity, surjectivity, bijectivity)"
+      ],
+      "suggested_difficulty": "medium",
+      "study_resources": [
+        "Khan Academy: Linear transformations and matrices",
+        "3Blue1Brown's 'Essence of Linear Algebra' series (particularly on transformations)",
+        "Practice problems on rank, nullity, and properties of linear maps"
+      ],
+      "encouragement": "Your mathematical reasoning is exceptionally strong—you've mastered the core calculations and logical structure. The feedback highlights opportunities to deepen your conceptual connections, which will make your explanations even more insightful. You're clearly thinking like a mathematician, and with a bit more attention to explicit conceptual linking, your work will be both technically perfect and pedagogically comprehensive. Keep up the excellent analytical approach!"
+    },
+    "agents_used": [
+      "quiz_generator",
+      "tutor",
+      "student_generator",
+      "evaluator",
+      "feedback"
+    ]
+  },
+  {
+    "case_number": 2,
+    "case_name": "成功案例2: 良好答案",
+    "case_type": "成功",
+    "topic": "Probability",
+    "difficulty": "easy",
+    "question": "A standard six-sided die is rolled once. What is the probability of rolling a number greater than 4? Express your answer as a simplified fraction.",
+    "explanation": "Alright, let’s go step-by-step.\n\n---\n\n### **Step 1: Understanding the problem**\nWe have a **standard six-sided die** with faces numbered:  \n\\[\n1, 2, 3, 4, 5, 6\n\\]  \nWe roll it once.  \nWe want the probability of rolling a number **greater than 4**.\n\n---\n\n### **Step 2: Identify favorable outcomes**\nNumbers greater than 4 on this die are:  \n\\[\n5, 6\n\\]  \nThat’s **2 favorable outcomes**.\n\n---\n\n### **Step 3: Identify total possible outcomes**\nWhen rolling a fair six-sided die once, the possible outcomes are:  \n\\[\n1, 2, 3, 4, 5, 6\n\\]  \nThat’s **6 total possible outcomes**.\n\n---\n\n### **Step 4: Apply probability formula**\nFor a fair die, each outcome is equally likely.  \nProbability is given by:\n\\[\nP(\\text{event}) = \\frac{\\text{Number of favorable outcomes}}{\\text{Total number of possible outcomes}}\n\\]\nSo:\n\\[\nP(\\text{number} > 4) = \\frac{2}{6}\n\\]\n\n---\n\n### **Step 5: Simplify the fraction**\n\\[\n\\frac{2}{6} = \\frac{1}{3}\n\\]\n\n---\n\n### **Step 6: Double-check reasoning**\nNumbers greater than 4 → strictly > 4, so not including 4.  \nYes, only 5 and 6.  \nTotal outcomes = 6.  \nProbability = \\( \\frac{2}{6} = \\frac{1}{3} \\).\n\n---\n\n### **Step 7: Example for clarity**\nExample 1: If you roll the die 300 times, you’d expect roughly:\n\\[\n\\frac{1}{3} \\times 300 = 100 \\text{ times}\n\\]\nto get a number greater than 4 (5 or 6).\n\nExample 2: If the problem asked for “greater than 2,” favorable outcomes would be 3, 4, 5, 6 → 4 outcomes → probability \\( \\frac{4}{6} = \\frac{2}{3} \\).\n\n---\n\n\\[\n\\boxed{\\frac{1}{3}}\n\\]\n\n**Final answer:** The probability is \\( \\frac{1}{3} \\).",
+    "student_answer": "Alright, so the question is asking for the probability of rolling a number greater than 4 on a six-sided die.  \n\nFirst, I know the possible outcomes when rolling a standard die are: 1, 2, 3, 4, 5, 6. That’s 6 total outcomes.  \n\nNumbers greater than 4 would be 5 and 6. That’s 2 favorable outcomes.  \n\nSo the probability should be favorable outcomes over total outcomes:  \n\n\\[\n\\frac{2}{6} = \\frac{1}{3}\n\\]\n\nWait — I should double-check if “greater than 4” includes 4 itself. No, “greater than 4” means strictly more than 4, so just 5 and 6.  \n\nSo yeah, the answer is \\(\\frac{1}{3}\\).",
+    "answer_quality": "good",
+    "evaluation": {
+      "correctness": 10,
+      "clarity": 9,
+      "completeness": 8,
+      "pedagogical_value": 7,
+      "depth": 6,
+      "creativity": 5,
+      "score": 86,
+      "strengths": [
+        "Perfectly correct final answer and calculation",
+        "Clear identification of favorable outcomes (5,6) and total outcomes (6)",
+        "Demonstrates self-checking by verifying interpretation of 'greater than 4'",
+        "Logical step-by-step reasoning is evident"
+      ],
+      "weaknesses": [
+        "Could benefit from explicitly stating the probability formula",
+        "Missing explicit mention of equally likely outcomes assumption",
+        "No alternative examples or connections to broader probability concepts",
+        "Explanation is somewhat brief compared to reference answer"
+      ],
+      "feedback": "Excellent work! Your answer is mathematically perfect and shows good reasoning. You correctly identified the favorable outcomes (5,6) and total outcomes (6), simplified the fraction properly, and even double-checked your interpretation of 'greater than 4.' To enhance your explanation further, consider: 1) Explicitly stating the probability formula P(event) = favorable/total, 2) Mentioning that each die face is equally likely, and 3) Providing a brief real-world context or checking your answer with a different method (like expected frequency). Your current approach is strong for getting the right answer, but adding these elements would make your explanation more complete and pedagogically valuable."
+    },
+    "feedback": {
+      "next_steps": [
+        "Practice explicitly stating the probability formula P(event) = favorable outcomes / total outcomes in your explanations",
+        "Incorporate the assumption of equally likely outcomes when solving probability problems with fair dice, coins, or cards",
+        "Try solving similar problems with different conditions (e.g., probability of rolling a number less than 3, or an even number) and compare your reasoning process"
+      ],
+      "recommended_topics": [
+        "Foundations of Probability Theory",
+        "Probability with Compound Events"
+      ],
+      "suggested_difficulty": "easy",
+      "study_resources": [
+        "Khan Academy: Basic Probability",
+        "Interactive probability simulations with dice and coins (e.g., online dice rollers or probability simulators)"
+      ],
+      "encouragement": "Your mathematical reasoning is spot-on! You have a strong foundation in identifying outcomes and performing calculations correctly. Building on this by adding explicit formula statements and conceptual explanations will make your problem-solving even more robust and transferable to more complex scenarios. Keep up the excellent work!"
+    },
+    "agents_used": [
+      "quiz_generator",
+      "tutor",
+      "student_generator",
+      "evaluator",
+      "feedback"
+    ]
+  },
+  {
+    "case_number": 3,
+    "case_name": "失败案例1: 较差答案",
+    "case_type": "失败",
+    "topic": "Calculus",
+    "difficulty": "hard",
+    "question": "Consider the function f(x) = ∫ from 0 to x² of e^{-t²} dt. Find the exact value of the limit as x approaches 0 of (f(x) - x²) / x⁶.",
+    "explanation": "Alright, let’s go step-by-step.\n\n---\n\n## **1. Understanding the problem**\n\nWe are given:\n\n\\[\nf(x) = \\int_{0}^{x^2} e^{-t^2} \\, dt\n\\]\n\nWe want:\n\n\\[\nL = \\lim_{x \\to 0} \\frac{f(x) - x^2}{x^6}\n\\]\n\n---\n\n## **2. Expand \\( f(x) \\) using series for \\( e^{-t^2} \\)**\n\nWe know:\n\n\\[\ne^{-t^2} = 1 - t^2 + \\frac{t^4}{2!} - \\frac{t^6}{3!} + \\frac{t^8}{4!} - \\dots\n\\]\n\nIntegrate term-by-term from \\( 0 \\) to \\( x^2 \\):\n\n\\[\n\\int_{0}^{x^2} e^{-t^2} \\, dt\n= \\int_{0}^{x^2} \\left[ 1 - t^2 + \\frac{t^4}{2} - \\frac{t^6}{6} + \\frac{t^8}{24} - \\dots \\right] dt\n\\]\n\n---\n\n## **3. Perform the integration**\n\n\\[\n\\int_{0}^{x^2} 1 \\, dt = x^2\n\\]\n\\[\n\\int_{0}^{x^2} (-t^2) \\, dt = -\\frac{t^3}{3} \\Big|_{0}^{x^2} = -\\frac{x^6}{3}\n\\]\n\\[\n\\int_{0}^{x^2} \\frac{t^4}{2} \\, dt = \\frac{t^5}{10} \\Big|_{0}^{x^2} = \\frac{x^{10}}{10}\n\\]\n\\[\n\\int_{0}^{x^2} \\left(-\\frac{t^6}{6}\\right) dt = -\\frac{t^7}{42} \\Big|_{0}^{x^2} = -\\frac{x^{14}}{42}\n\\]\n\\[\n\\int_{0}^{x^2} \\frac{t^8}{24} \\, dt = \\frac{t^9}{216} \\Big|_{0}^{x^2} = \\frac{x^{18}}{216}\n\\]\nand so on.\n\nThus:\n\n\\[\nf(x) = x^2 - \\frac{x^6}{3} + \\frac{x^{10}}{10} - \\frac{x^{14}}{42} + \\dots\n\\]\n\n---\n\n## **4. Substitute into the limit expression**\n\n\\[\nf(x) - x^2 = -\\frac{x^6}{3} + \\frac{x^{10}}{10} - \\frac{x^{14}}{42} + \\dots\n\\]\n\nSo:\n\n\\[\n\\frac{f(x) - x^2}{x^6} = -\\frac{1}{3} + \\frac{x^4}{10} - \\frac{x^8}{42} + \\dots\n\\]\n\n---\n\n## **5. Take the limit as \\( x \\to 0 \\)**\n\nAll terms with positive powers of \\( x \\) vanish:\n\n\\[\n\\lim_{x \\to 0} \\frac{f(x) - x^2}{x^6} = -\\frac{1}{3}\n\\]\n\n---\n\n## **6. Double-check with L’Hôpital’s rule (alternative method)**\n\nLet’s verify by differentiation if needed.\n\nLet \\( u = x^2 \\), but careful: \\( f(x) = F(x^2) \\) where \\( F(u) = \\int_{0}^{u} e^{-t^2} dt \\).\n\nThen \\( f'(x) = F'(x^2) \\cdot 2x = e^{-x^4} \\cdot 2x \\).\n\nWe want limit of \\( \\frac{f(x) - x^2}{x^6} \\) as \\( x \\to 0 \\), which is \\( \\frac{0}{0} \\) form.\n\n---\n\n**First derivative** of numerator:  \n\\( f'(x) - 2x = 2x e^{-x^4} - 2x = 2x(e^{-x^4} - 1) \\).\n\nDenominator derivative: \\( 6x^5 \\).\n\nSo after one L’Hôpital:\n\n\\[\n\\lim_{x \\to 0} \\frac{2x(e^{-x^4} - 1)}{6x^5}\n= \\lim_{x \\to 0} \\frac{e^{-x^4} - 1}{3x^4}\n\\]\n\n---\n\n**Now \\( e^{-x^4} - 1 = -x^4 + \\frac{x^8}{2} - \\dots \\)**\n\nSo:\n\n\\[\n\\frac{e^{-x^4} - 1}{3x^4} = \\frac{-x^4 + \\dots}{3x^",
+    "student_answer": "I think the limit is just zero because when x is really small, everything goes to zero. The function f(x) looks complicated with an integral and an exponential, but since the upper limit is x², and x is near 0, the integral is basically from 0 to 0, so f(x) = 0. Then the numerator becomes 0 - x² = -x², and dividing by x⁶ gives -1/x⁴, which goes to negative infinity. Wait, that’s not zero. Actually, maybe I should use L’Hôpital’s rule? But I’m not sure how to differentiate the integral part. I remember something about the derivative of an integral being the function itself, so maybe f’(x) = e^{-(x²)²} times something? Anyway, I’ll just say the limit is 0 because it seems right.",
+    "answer_quality": "poor",
+    "evaluation": {
+      "correctness": 2,
+      "clarity": 4,
+      "completeness": 2,
+      "pedagogical_value": 3,
+      "depth": 2,
+      "creativity": 1,
+      "score": 26,
+      "strengths": [
+        "Recognizes the need to analyze behavior as x→0",
+        "Attempts to reason through the problem rather than giving up completely",
+        "Shows some awareness of L'Hôpital's rule as a potential approach"
+      ],
+      "weaknesses": [
+        "Final answer is incorrect (states limit is 0 when it's -1/3)",
+        "Shows confusion about fundamental calculus concepts (derivative of integral with variable limit)",
+        "Inconsistent reasoning (first concludes -1/x⁴ → -∞, then arbitrarily changes to 0)",
+        "No systematic approach or verification",
+        "Doesn't recognize the indeterminate form 0/0 properly"
+      ],
+      "feedback": "Your answer shows you're thinking about the problem, but there are several conceptual gaps. First, when you said f(x)=0 because the integral goes from 0 to 0, that's correct only at x=0, but for the limit we need behavior NEAR 0, not AT 0. Your reasoning that (0-x²)/x⁶ = -1/x⁴ → -∞ is flawed because f(x) is NOT exactly 0 when x≠0. The key insight is that f(x) ≈ x² - x⁶/3 + ... for small x, so f(x)-x² ≈ -x⁶/3, making the limit -1/3. To improve: 1) Learn the Fundamental Theorem of Calculus properly - if F(u)=∫₀ᵘ e^{-t²}dt, then F'(u)=e^{-u²}, so f'(x)=2x·e^{-x⁴}. 2) Practice series expansions for limits. 3) When you get contradictory results (-∞ vs 0), that's a red flag to re-examine your assumptions. The systematic approaches (series expansion or multiple L'Hôpital applications) would lead to the correct answer."
+    },
+    "feedback": {
+      "next_steps": [
+        "Step 1: Review the Fundamental Theorem of Calculus Part 1 - practice differentiating integrals with variable upper limits like d/dx[∫₀^{g(x)} h(t) dt] = h(g(x))·g'(x)",
+        "Step 2: Work through 3-5 limit problems involving indeterminate forms (0/0) using both L'Hôpital's rule and series expansion methods to compare approaches",
+        "Step 3: When solving limits, develop a habit of checking your answer by testing with very small values (like x=0.001) to catch unreasonable results like -∞ vs finite numbers"
+      ],
+      "recommended_topics": [
+        "Fundamental Theorem of Calculus applications",
+        "Series expansions (Taylor/Maclaurin) for evaluating limits"
+      ],
+      "suggested_difficulty": "medium",
+      "study_resources": [
+        "Khan Academy: 'Fundamental Theorem of Calculus' and 'L'Hôpital's rule' sections",
+        "Paul's Online Math Notes: 'Calculus I - Indeterminate Forms and L'Hospital's Rule'"
+      ],
+      "encouragement": "You're on the right track by recognizing this requires limit analysis and considering L'Hôpital's rule. The fact that you attempted reasoning through the problem rather than giving up shows good mathematical thinking. With some focused practice on the Fundamental Theorem and series methods, you'll be solving these confidently. Remember: when you get contradictory results like -∞ and 0, that's your intuition telling you to re-examine - that's actually a valuable skill!"
+    },
+    "agents_used": [
+      "quiz_generator",
+      "tutor",
+      "student_generator",
+      "evaluator",
+      "feedback"
+    ]
+  },
+  {
+    "case_number": 4,
+    "case_name": "失败案例2: 答非所问",
+    "case_type": "失败",
+    "topic": "Data Structures",
+    "difficulty": "medium",
+    "question": "Given a hash table with 10 buckets (indices 0-9) that uses separate chaining for collision resolution, and a hash function h(key) = key % 10, show the final state of the hash table after inserting the following keys in this order: 25, 37, 42, 15, 8, 31, 19, 52. For your answer, list each bucket index and the keys stored in that bucket's linked list (in insertion order).",
+    "explanation": "Alright, let’s go step-by-step.\n\n---\n\n## **1. Understanding the setup**\n- **Hash table size:** 10 buckets (indices 0–9)\n- **Hash function:** \\( h(key) = key \\bmod 10 \\)\n- **Collision resolution:** Separate chaining (each bucket is a linked list, new colliding keys are appended at the end of the list)\n- **Insertion order:** 25, 37, 42, 15, 8, 31, 19, 52\n\n---\n\n## **2. Compute hash for each key**\n\n| Key | \\( h(key) = key \\% 10 \\) | Bucket |\n|-----|--------------------------|--------|\n| 25  | 25 % 10 = **5**          | 5      |\n| 37  | 37 % 10 = **7**          | 7      |\n| 42  | 42 % 10 = **2**          | 2      |\n| 15  | 15 % 10 = **5**          | 5      |\n| 8   | 8 % 10 = **8**           | 8      |\n| 31  | 31 % 10 = **1**          | 1      |\n| 19  | 19 % 10 = **9**          | 9      |\n| 52  | 52 % 10 = **2**          | 2      |\n\n---\n\n## **3. Insert step-by-step**\n\nInitially, all buckets are empty (linked lists empty).\n\n**Insert 25** → bucket 5:  \nBucket 5: [25]\n\n**Insert 37** → bucket 7:  \nBucket 7: [37]\n\n**Insert 42** → bucket 2:  \nBucket 2: [42]\n\n**Insert 15** → bucket 5 (collision with 25):  \nBucket 5: [25 → 15]\n\n**Insert 8** → bucket 8:  \nBucket 8: [8]\n\n**Insert 31** → bucket 1:  \nBucket 1: [31]\n\n**Insert 19** → bucket 9:  \nBucket 9: [19]\n\n**Insert 52** → bucket 2 (collision with 42):  \nBucket 2: [42 → 52]\n\n---\n\n## **4. Final state of hash table**\n\n| Bucket | Linked list (insertion order) |\n|--------|-------------------------------|\n| 0      | (empty)                       |\n| 1      | 31                            |\n| 2      | 42 → 52                       |\n| 3      | (empty)                       |\n| 4      | (empty)                       |\n| 5      | 25 → 15                       |\n| 6      | (empty)                       |\n| 7      | 37                            |\n| 8      | 8                             |\n| 9      | 19                            |\n\n---\n\n## **5. Summary**\n- **Collisions occurred:**\n  1. Key 15 collided with 25 in bucket 5.\n  2. Key 52 collided with 42 in bucket 2.\n- All other keys went to unique buckets.\n- Separate chaining means each bucket’s list grows with new colliding keys appended at the end.\n\nThis is the final hash table after all insertions.",
+    "student_answer": "A hash table is a data structure that implements an associative array by mapping keys to values using a hash function. The main idea is to compute an index into an array of buckets from the key, which allows for average constant-time complexity for search, insertion, and deletion operations. Separate chaining is one method to handle collisions, where each bucket contains a linked list of entries that hash to the same index. This approach is simple and effective, especially when the load factor is kept reasonable. In general, the efficiency of a hash table depends on the quality of the hash function and the distribution of keys.",
+    "answer_quality": "off_topic",
+    "evaluation": {
+      "correctness": 0,
+      "clarity": 8,
+      "completeness": 0,
+      "pedagogical_value": 2,
+      "depth": 2,
+      "creativity": 0,
+      "score": 19,
+      "strengths": [
+        "The student demonstrates understanding of hash table concepts in general",
+        "The explanation of separate chaining is technically accurate",
+        "The writing is clear and well-structured"
+      ],
+      "weaknesses": [
+        "The answer completely fails to address the specific question asked",
+        "No actual hash table state is shown for the given keys",
+        "No calculations or step-by-step insertions are performed",
+        "The response is generic rather than specific to the problem"
+      ],
+      "feedback": "Your explanation of hash tables and separate chaining is conceptually correct, but you failed to answer the actual question. The problem asked you to show the final state of a specific hash table after inserting specific keys. You should have: 1) Calculated h(key) = key % 10 for each key (25, 37, 42, 15, 8, 31, 19, 52), 2) Shown step-by-step insertions into buckets 0-9, 3) Listed each bucket with its linked list contents. Next time, make sure to directly address what the question asks for rather than providing only general background information. Start by computing the hash values, then show the insertion process, and finally present the complete table."
+    },
+    "feedback": {
+      "next_steps": [
+        "Step 1: Calculate hash values for each key using h(key) = key % 10. For example: 25 % 10 = 5, 37 % 10 = 7, etc.",
+        "Step 2: Show the insertion process step-by-step into buckets 0-9 using separate chaining. For instance, when inserting 25, it goes to bucket 5; when inserting 15, it also goes to bucket 5 and chains with 25.",
+        "Step 3: Present the final hash table state by listing each bucket (0-9) with its linked list contents. For example: Bucket 5: 25 → 15 → ..."
+      ],
+      "recommended_topics": [
+        "Hash function implementation and collision resolution",
+        "Practical application of hash tables with specific examples"
+      ],
+      "suggested_difficulty": "easy",
+      "study_resources": [
+        "Interactive hash table visualization tools (e.g., VisuAlgo)",
+        "Practice problems on hash table insertion with separate chaining"
+      ],
+      "encouragement": "You have a solid grasp of hash table concepts and explain them clearly—that's a great foundation! Now, focus on applying that knowledge directly to specific problems. With a bit more practice on step-by-step execution, you'll master this skill quickly."
+    },
+    "agents_used": [
+      "quiz_generator",
+      "tutor",
+      "student_generator",
+      "evaluator",
+      "feedback"
+    ]
+  }
+]

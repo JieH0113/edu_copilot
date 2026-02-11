@@ -1,0 +1,82 @@
+[
+  {
+    "stage": "格式验证",
+    "before": 5000,
+    "after": 5000,
+    "removed": 0,
+    "removal_rate": "0.00%",
+    "reason": "必需字段: ['instruction', 'output']"
+  },
+  {
+    "stage": "长度过滤",
+    "before": 5000,
+    "after": 4385,
+    "removed": 615,
+    "removal_rate": "12.30%",
+    "reason": "保留50-2048字符"
+  },
+  {
+    "stage": "精确去重",
+    "before": 4385,
+    "after": 4196,
+    "removed": 189,
+    "removal_rate": "4.31%",
+    "reason": "移除完全重复的文本"
+  },
+  {
+    "stage": "语义去重",
+    "before": 4196,
+    "after": 1683,
+    "removed": 2513,
+    "removal_rate": "59.89%",
+    "reason": "相似度阈值: 0.95"
+  },
+  {
+    "stage": "质量过滤",
+    "before": 1683,
+    "after": 862,
+    "removed": 821,
+    "removal_rate": "48.78%",
+    "reason": "最低分数: 0.6, Top-3000"
+  },
+  {
+    "stage": "格式验证",
+    "before": 5000,
+    "after": 5000,
+    "removed": 0,
+    "removal_rate": "0.00%",
+    "reason": "必需字段: ['prompt', 'chosen', 'rejected']"
+  },
+  {
+    "stage": "长度过滤",
+    "before": 5000,
+    "after": 4453,
+    "removed": 547,
+    "removal_rate": "10.94%",
+    "reason": "保留50-2048字符"
+  },
+  {
+    "stage": "精确去重",
+    "before": 4453,
+    "after": 89,
+    "removed": 4364,
+    "removal_rate": "98.00%",
+    "reason": "移除完全重复的文本"
+  },
+  {
+    "stage": "语义去重",
+    "before": 89,
+    "after": 89,
+    "removed": 0,
+    "removal_rate": "0.00%",
+    "reason": "相似度阈值: 0.95"
+  },
+  {
+    "stage": "质量过滤",
+    "before": 89,
+    "after": 89,
+    "removed": 0,
+    "removal_rate": "0.00%",
+    "reason": "基于rubric分数选择Top-3000"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "best_global_step": null,
+  "best_metric": null,
+  "best_model_checkpoint": null,
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 12,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.4444444444444444,
+      "grad_norm": 13.021523475646973,
+      "learning_rate": 8.333333333333334e-06,
+      "logits/chosen": -1.2304813861846924,
+      "logits/rejected": -1.0324523448944092,
+      "logps/chosen": -444.876953125,
+      "logps/rejected": -487.6551208496094,
+      "loss": 0.5747,
+      "rewards/accuracies": 0.7749999761581421,
+      "rewards/chosen": 0.3702842593193054,
+      "rewards/margins": 0.29300975799560547,
+      "rewards/rejected": 0.07727447152137756,
+      "step": 5
+    },
+    {
+      "epoch": 0.8888888888888888,
+      "grad_norm": 10.783510208129883,
+      "learning_rate": 4.166666666666667e-06,
+      "logits/chosen": -1.0897305011749268,
+      "logits/rejected": -0.9089395403862,
+      "logps/chosen": -446.1956481933594,
+      "logps/rejected": -493.53173828125,
+      "loss": 0.557,
+      "rewards/accuracies": 0.875,
+      "rewards/chosen": 0.4240853190422058,
+      "rewards/margins": 0.33745265007019043,
+      "rewards/rejected": 0.08663269877433777,
+      "step": 10
+    }
+  ],
+  "logging_steps": 5,
+  "max_steps": 12,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 1,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": true
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 0.0,
+  "train_batch_size": 2,
+  "trial_name": null,
+  "trial_params": null
+}
