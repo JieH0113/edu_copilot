@@ -1,9 +1,0 @@
-{
-  "total": 5000,
-  "difficulty_distribution": {
-    "easy": 1492,
-    "medium": 2528,
-    "hard": 980
-  },
-  "method": "curriculum_aware_synthesis"
-}
